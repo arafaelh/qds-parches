@@ -1,0 +1,19 @@
+{
+    "Tipo":  "QDS-Parches",
+    "Esquema":  1,
+    "Numero":  1,
+    "Publicado":  "2026-12-26T17:17:49.4430374-05:00",
+    "Vence":  "2027-01-25T17:17:49.4430374-05:00",
+    "Fichas":  [
+                   {
+                       "Id":  "7zip",
+                       "Version":  "26.06",
+                       "Url":  "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
+                       "SHA256":  "9B697F65ECC2D9B0152F5EE96D72DDE522A7827690349D9307935DACF40F42EC",
+                       "Tipo":  "exe",
+                       "Argumentos":  "/S",
+                       "Fabricante":  "",
+                       "SinFirma":  true
+                   }
+               ]
+}

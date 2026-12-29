@@ -1,9 +1,9 @@
 {
     "Tipo":  "QDS-Parches",
     "Esquema":  1,
-    "Numero":  2,
-    "Publicado":  "2026-12-27T18:46:06.5919050-05:00",
-    "Vence":  "2027-01-26T18:46:06.5919050-05:00",
+    "Numero":  3,
+    "Publicado":  "2026-12-29T00:35:47.6888721-05:00",
+    "Vence":  "2027-01-28T00:35:47.6888721-05:00",
     "Fichas":  [
                    {
                        "Id":  "7zip",
@@ -15,5 +15,27 @@
                        "Fabricante":  "",
                        "SinFirma":  true
                    }
-               ]
+               ],
+    "SiFalta":  [
+                    {
+                        "Id":  "keepass",
+                        "Version":  "2.62.0",
+                        "Url":  "https://sourceforge.net/projects/keepass/files/KeePass%202.x/2.62/KeePass-2.62-Setup.exe/download",
+                        "SHA256":  "84CD9829FC4DBB04320DB69D7BC78DBE29A70142C16B474D4ACD7463DC45409E",
+                        "Tipo":  "exe",
+                        "Argumentos":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /ALLUSERS",
+                        "Fabricante":  "CN=\"Open Source Developer, Dominik Reichl\", O=Open Source Developer, L=Metzingen, S=Baden-Württemberg, C=DE",
+                        "SinFirma":  false
+                    },
+                    {
+                        "Id":  "acrobat-reader",
+                        "Version":  "26.003.22210",
+                        "Url":  "https://ardownload3.adobe.com/pub/adobe/acrobat/win/AcrobatDC/2600322210/AcroRdrDCx642600322210_MUI.exe",
+                        "SHA256":  "0E2C062DF26ADB292878E1718CF184A42E4BD04F5D7921F6FDBF4D0D29144E00",
+                        "Tipo":  "exe",
+                        "Argumentos":  "-sfx_nu /sAll /rs /msi",
+                        "Fabricante":  "CN=Adobe Inc., OU=Acrobat DC, O=Adobe Inc., L=San Jose, S=ca, C=US, SERIALNUMBER=2748129, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+                        "SinFirma":  false
+                    }
+                ]
 }

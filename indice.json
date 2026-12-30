@@ -1,9 +1,9 @@
 {
     "Tipo":  "QDS-Parches",
     "Esquema":  1,
-    "Numero":  3,
-    "Publicado":  "2026-12-29T00:35:47.6888721-05:00",
-    "Vence":  "2027-01-28T00:35:47.6888721-05:00",
+    "Numero":  4,
+    "Publicado":  "2026-12-30T13:31:25.7880489-05:00",
+    "Vence":  "2027-01-29T13:31:25.7880489-05:00",
     "Fichas":  [
                    {
                        "Id":  "7zip",
@@ -14,6 +14,16 @@
                        "Argumentos":  "/S",
                        "Fabricante":  "",
                        "SinFirma":  true
+                   },
+                   {
+                       "Id":  "dbeaver",
+                       "Version":  "26.3.1",
+                       "Url":  "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe",
+                       "SHA256":  "2A637E912596569340CACDC53D03BB1812E4B1265F4F33A5119D733FA204D4D2",
+                       "Tipo":  "exe",
+                       "Argumentos":  "/S /allusers",
+                       "Fabricante":  "CN=DBeaver Corp, O=DBeaver Corp, L=New York, S=New York, C=US",
+                       "SinFirma":  false
                    }
                ],
     "SiFalta":  [
@@ -37,5 +47,67 @@
                         "Fabricante":  "CN=Adobe Inc., OU=Acrobat DC, O=Adobe Inc., L=San Jose, S=ca, C=US, SERIALNUMBER=2748129, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
                         "SinFirma":  false
                     }
-                ]
+                ],
+    "Catalogo":  [
+                     {
+                         "Id":  "zoom",
+                         "Version":  "7.3.55624",
+                         "Url":  "https://zoom.us/client/7.3.0.55624/ZoomInstallerFull.msi?archType=x64",
+                         "SHA256":  "04B389E4F8BFF57D3894878D12D380F41CDB31021E1C57E29403F2D0C5D2093B",
+                         "Tipo":  "msi",
+                         "Argumentos":  "",
+                         "Fabricante":  "CN=\"Zoom Communications, Inc.\", O=\"Zoom Communications, Inc.\", L=San Jose, S=California, C=US, SERIALNUMBER=4969967, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+                         "SinFirma":  false
+                     },
+                     {
+                         "Id":  "powerbi",
+                         "Version":  "2.161.851.0",
+                         "Url":  "https://download.microsoft.com/download/8/8/0/880BCA75-79DD-466A-927D-1ABF1F5454B0/PBIDesktopSetup-2026-12_x64.exe",
+                         "SHA256":  "FDBF92ECB4834A43A1359CEA5B7DA91AB6EBE677D21F002D4AB5627C01938E8A",
+                         "Tipo":  "exe",
+                         "Argumentos":  "/quiet /norestart ACCEPT_EULA=1",
+                         "Fabricante":  "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+                         "SinFirma":  false
+                     },
+                     {
+                         "Id":  "vscode",
+                         "Version":  "1.151.1",
+                         "Url":  "https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/VSCodeSetup-x64-1.151.1.exe",
+                         "SHA256":  "1B9D5C767E96A95AC0353B98574635D33C7E90A0323E51BD4F896FA3277AC40B",
+                         "Tipo":  "exe",
+                         "Argumentos":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /mergetasks=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath",
+                         "Fabricante":  "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+                         "SinFirma":  false
+                     },
+                     {
+                         "Id":  "git",
+                         "Version":  "2.56.1.2",
+                         "Url":  "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
+                         "SHA256":  "4666C08263A3D9E2B2631CC27A4B4B4FAC67CE9815470B8FE10219DC09BD8B1F",
+                         "Tipo":  "exe",
+                         "Argumentos":  "/SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART",
+                         "Fabricante":  "CN=Johannes Schindelin, O=Johannes Schindelin, L=Bruehl, C=DE",
+                         "SinFirma":  false
+                     },
+                     {
+                         "Id":  "notepadpp",
+                         "Version":  "8.9.9.1",
+                         "Url":  "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
+                         "SHA256":  "CE3267F5C4E7E42F847E00F4B20234DA6150647203033CDDE34A69593EFC3152",
+                         "Tipo":  "exe",
+                         "Argumentos":  "/S",
+                         "Fabricante":  "E=don.h@free.fr, CN=\"NOTEPAD++\", O=\"NOTEPAD++\", L=Paris, S=Île-de-France, C=FR",
+                         "SinFirma":  false
+                     },
+                     {
+                         "Id":  "nodejs",
+                         "Version":  "26.15.1",
+                         "Url":  "https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi",
+                         "SHA256":  "23756B66F3818EC4A8EEB205EB7088C9559B126444CB1F63351BBE9DCE78FF82",
+                         "Tipo":  "msi",
+                         "Argumentos":  "",
+                         "Fabricante":  "CN=OpenJS Foundation, O=OpenJS Foundation, L=San Francisco, S=California, C=US",
+                         "SinFirma":  false
+                     }
+                 ]
 }
